@@ -1,0 +1,454 @@
+era: 九州通史底盘
+era_id: jiuzhou_core
+entities:
+  # =========================================================================
+  # 十二主星 (kind: star, policy: open_canon)
+  # =========================================================================
+  - id: star_taiyang
+    name: 太阳
+    aliases: []
+    kind: star
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 十二主星之一，主生机与炽烈光明。
+
+  - id: star_guxuan
+    name: 谷玄
+    aliases: []
+    kind: star
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 十二主星之一，主死亡、吸收与绝对黑暗。
+
+  - id: star_mingyue
+    name: 明月
+    aliases: ["太阴"]
+    kind: star
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 十二主星之一（另说含太阴），主明澈精神状态。
+
+  - id: star_anyue
+    name: 暗月
+    aliases: ["影月"]
+    kind: star
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 十二主星之一，主厄运与阴暗之象。
+
+  - id: star_yufei
+    name: 郁非
+    aliases: []
+    kind: star
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 十二主星之一，主烈火、激情与变动。
+
+  - id: star_genbai
+    name: 亘白
+    aliases: []
+    kind: star
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 十二主星之一，主平静、精神本源与风气。
+
+  - id: star_yinchi
+    name: 印池
+    aliases: []
+    kind: star
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 十二主星之一，主沉思、积累与水象。
+
+  - id: star_tianhe
+    name: 填盍
+    aliases: ["填星"]
+    kind: star
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 十二主星之一，主厚重、固守与土象。
+
+  - id: star_suizheng
+    name: 岁正
+    aliases: ["太岁"]
+    kind: star
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 十二主星之一，主岁序流转与福祉。
+
+  - id: star_miluo
+    name: 密罗
+    aliases: []
+    kind: star
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 十二主星之一，主幻象与迷失。
+
+  - id: star_huanhua
+    name: 寰化
+    aliases: []
+    kind: star
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 十二主星之一，主秩序推演与解析。
+
+  - id: star_liezhang
+    name: 裂章
+    aliases: []
+    kind: star
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 十二主星之一，主崩解、刚烈与金石。
+
+  # =========================================================================
+  # 三陆九州地理坐标 (kind: location, policy: open_canon)
+  # =========================================================================
+  - id: loc_beilu
+    name: 北陆
+    aliases: []
+    kind: location
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 九州三陆之一，辖殇州、瀚州、宁州。
+
+  - id: loc_donglu
+    name: 东陆
+    aliases: []
+    kind: location
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 九州三陆之一，辖中州、宛州、越州、澜州。
+
+  - id: loc_xilu
+    name: 西陆
+    aliases: []
+    kind: location
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 九州三陆之一，辖云州、雷州。
+
+  - id: loc_shangzhou
+    name: 殇州
+    aliases: []
+    kind: location
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 北陆极寒之地，夸父原乡之一。
+
+  - id: loc_hanzhou
+    name: 瀚州
+    aliases: []
+    kind: location
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 北陆草原之地，游牧部族故土。
+
+  - id: loc_ningzhou
+    name: 宁州
+    aliases: []
+    kind: location
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 北陆森林高原，羽族聚居区。
+
+  - id: loc_zhongzhou
+    name: 中州
+    aliases: []
+    kind: location
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 东陆核心腹地，历代中原王朝中枢。
+
+  - id: loc_wanzhou
+    name: 宛州
+    aliases: []
+    kind: location
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 东陆商贸富庶之州。
+
+  - id: loc_yuezhou
+    name: 越州
+    aliases: []
+    kind: location
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 东陆东南山泽大州。
+
+  - id: loc_lanzhou
+    name: 澜州
+    aliases: []
+    kind: location
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 东陆北部山林之州。
+
+  - id: loc_yunzhou
+    name: 云州
+    aliases: []
+    kind: location
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 西陆多雾与秘境之州。
+
+  - id: loc_leizhou
+    name: 雷州
+    aliases: []
+    kind: location
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 西陆海滨半岛与雷泽之州。
+
+  - id: loc_tianqi
+    name: 天启城
+    aliases: ["天启", "天齐城"]
+    kind: location
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 中州帝都，含荒城、墟城、皇城三重格局。
+
+  - id: loc_tiantuo_strait
+    name: 天拓海峡
+    aliases: []
+    kind: location
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 分隔北陆与东陆之海峡。
+
+  - id: loc_xuechiyuan
+    name: 雪炽原
+    aliases: []
+    kind: location
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 牧云与穆如立约之北陆雪原。
+
+  # =========================================================================
+  # 六大种族与跨朝代公共组织 (kind: faction, policy: open_canon)
+  # =========================================================================
+  - id: fac_renzu
+    name: 人族
+    aliases: ["华族", "蛮族"]
+    kind: faction
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 九州人口最众之种族，分东陆华族与北陆蛮族。
+
+  - id: fac_yuzu
+    name: 羽族
+    aliases: ["羽人"]
+    kind: faction
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 九州六大种族之一，骨骼中空，经羽歇展翼。
+
+  - id: fac_heluo_guild
+    name: 河络工坊
+    aliases: ["河络", "河洛"]
+    kind: faction
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 九州六大种族之一，善地下营建、蒸汽与精密机关。
+
+  - id: fac_kuafu
+    name: 夸父
+    aliases: []
+    kind: faction
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 九州六大种族之一，主居殇州之伟岸巨人。
+
+  - id: fac_jiaoren
+    name: 鲛人
+    aliases: ["鲛族"]
+    kind: faction
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 九州六大种族之一，栖海善织鲛绡。
+
+  - id: fac_meizu
+    name: 魅族
+    aliases: ["魅灵"]
+    kind: faction
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 九州六大种族之一，天地精神游丝凝聚之体。
+
+  - id: fac_tianqu
+    name: 天驱
+    aliases: ["天驱武士团"]
+    kind: faction
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 秉持铁甲依然在信念的跨朝代骑士同盟。
+
+  - id: fac_chenyue
+    name: 辰月
+    aliases: ["辰月教"]
+    kind: faction
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 崇尚混沌与历史推演的秘密秘术师组织。
+
+  - id: fac_tianluo
+    name: 天罗
+    aliases: ["天罗组织"]
+    kind: faction
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 跨朝代秘密刺客与情报机构。
+
+  # =========================================================================
+  # 八大正史王朝坐标 (kind: era_ref, policy: open_canon)
+  # =========================================================================
+  - id: era_ref_xian
+    name: 燹朝
+    aliases: []
+    kind: era_ref
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 九州传世最早世袭制部族联盟王朝。
+
+  - id: era_ref_chao
+    name: 晁朝
+    aliases: []
+    kind: era_ref
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 划分九州之信史开端王朝，末年三陆分离。
+
+  - id: era_ref_ben
+    name: 贲朝
+    aliases: []
+    kind: era_ref
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 承接晁朝之后、营建天齐城的东陆王朝。
+
+  - id: era_ref_yin
+    name: 胤朝
+    aliases: []
+    kind: era_ref
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 白氏大一统繁盛王朝。
+
+  - id: era_ref_xie
+    name: 燮朝
+    aliases: []
+    kind: era_ref
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 燮羽烈王姬野开创之姬姓王朝。
+
+  - id: era_ref_sheng
+    name: 晟朝
+    aliases: ["后燮"]
+    kind: era_ref
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 姬野直系后裔复辟所建王朝。
+
+  - id: era_ref_duan
+    name: 端朝
+    aliases: ["大端"]
+    kind: era_ref
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 牧云为帝、穆如掌兵之三百年共治王朝。
+
+  - id: era_ref_zheng
+    name: 徵朝
+    aliases: ["征朝"]
+    kind: era_ref
+    policy: open_canon
+    era_phases: []
+    owner_work: 九州宏观设定
+    owner_author: 九州设定组
+    notes: 端朝之后乱世两百年后统一东陆的褚姓王朝。

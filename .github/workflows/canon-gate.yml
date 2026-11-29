@@ -1,0 +1,61 @@
+name: Canon Conflict & Compliance Gate
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+jobs:
+  simple-graph-gate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install networkx pyyaml requests
+
+      - name: Run unit and integration tests
+        run: |
+          python -m unittest discover -s tests -v
+
+      - name: Build Layer 0 + Layer 1 world graph
+        run: |
+          python scripts/sg.py build-graph
+
+      - name: Verify zero-raw-text anti-retcon gate
+        run: |
+          python scripts/verify_zero_rawtext_gate.py
+
+      - name: Check all Duan Dynasty corpus drafts
+        run: |
+          python - <<'EOF'
+          import pathlib
+          import subprocess
+          import sys
+
+          stories = sorted(
+              p for p in pathlib.Path("corpus/duan").rglob("*.md")
+              if p.name.upper() != "README.MD" and not p.name.startswith("_")
+          )
+          if not stories:
+              print("No community story files yet under corpus/duan (clean zero-anchor baseline).")
+              sys.exit(0)
+
+          failed = False
+          for path in stories:
+              print(f"=== Checking {path} ===")
+              res = subprocess.run([sys.executable, "scripts/sg.py", "check", str(path)])
+              if res.returncode != 0:
+                  failed = True
+          sys.exit(1 if failed else 0)
+          EOF

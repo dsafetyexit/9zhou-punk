@@ -1,0 +1,172 @@
+era: 端朝
+era_id: duan
+atomic_facts:
+  - id: af_duan_muyun_sheng_ancestry
+    subject_id: char_muyun_sheng
+    subject_name: 牧云笙
+    predicate: ancestry_identity
+    object_summary: 半人半魅皇子，生母为魅族银容
+    era_phase: 端末
+    contradiction_patterns:
+      - "纯血人族|并非魅族|非魅族|非银容所生|南枯明仪亲生"
+    source_work: 九州·海上牧云记
+
+  - id: af_duan_muyun_sheng_abdicate
+    subject_id: char_muyun_sheng
+    subject_name: 牧云笙
+    predicate: abdicated
+    object_summary: 曾立为端隐帝，后弃位传位牧云涣
+    era_phase: 东西端分裂期
+    contradiction_patterns:
+      - "(?:从未|未曾|并未)(?:弃位|传位|禅让)"
+      - "终生为帝|稳坐皇位|一统至老"
+      - "传位(?:给|于)?(?:硕风|穆如|南枯)"
+    source_work: 年表-端朝 / 九州·海上牧云记
+
+  - id: af_duan_muru_hanjiang_regime
+    subject_id: char_muru_hanjiang
+    subject_name: 穆如寒江
+    predicate: founded_regime
+    object_summary: 端朝分裂期据宛州立西端，非降于东端
+    era_phase: 东西端分裂期
+    contradiction_patterns:
+      - "(?:从未|未曾|并未)(?:立西端|建西端|据宛州)"
+      - "归降东端|投降东端|归顺东端|终生归顺东端"
+    source_work: 年表-端朝 / 九州·海上牧云记
+
+  - id: af_duan_shuofeng_heye_revolt
+    subject_id: char_shuofeng_heye
+    subject_name: 硕风和叶
+    predicate: founded_regime
+    object_summary: 率瀚州八部联合反端攻天启，非投诚牧云
+    era_phase: 端末
+    contradiction_patterns:
+      - "(?:从未|未曾|并未)(?:起兵|反端|攻天启)"
+      - "投诚牧云|归降牧云皇族|终生臣服天启"
+    source_work: 年表-端朝 / 九州·海上牧云记
+
+  - id: af_duan_muyun_qin_fate
+    subject_id: char_muyun_qin
+    subject_name: 牧云勤
+    predicate: paralyzed
+    object_summary: 银容之变后瘫痪多年，溥宁十九年崩逝
+    era_phase: 端末
+    contradiction_patterns:
+      - "(?:从未|未曾|并未)(?:瘫痪|中秘术)"
+      - "一生康健无恙|长寿百岁|安享晚年"
+    source_work: 年表-端朝 / 九州·海上牧云记
+
+  - id: af_duan_yinrong_fate
+    subject_id: char_yinrong
+    subject_name: 银容
+    predicate: died_or_assassinated
+    object_summary: 魅族妃子，宫变中毁容赐死而非纯血终老
+    era_phase: 端末
+    contradiction_patterns:
+      - "纯血人族|并非魅族|非魅族"
+      - "终老宫中|安享晚年|幸免于难"
+    source_work: 九州·海上牧云记
+
+  - id: af_duan_muyun_luan_rebellion
+    subject_id: char_muyun_luan
+    subject_name: 牧云栾
+    predicate: reigned
+    object_summary: 宗室邺王谋逆引发乱局而未成久统帝业
+    era_phase: 端末
+    contradiction_patterns:
+      - "稳坐帝位数十年|一统九州建立栾朝"
+      - "(?:从未|未曾|并未)谋反"
+    source_work: 九州·海上牧云记
+
+  - id: af_duan_muru_exile
+    subject_id: fac_muru
+    subject_name: 穆如世家
+    predicate: exiled
+    object_summary: 溥宁十一年衡云关兵败后流放殇州
+    era_phase: 端末
+    contradiction_patterns:
+      - "(?:从未|未曾|并未)(?:被)?流放"
+      - "始终留守天启|从未离京|未曾去国"
+    source_work: 年表-端朝 / 九州·海上牧云记
+
+  - id: af_duan_muyun_tianyi_reign
+    subject_id: char_muyun_tianyi
+    subject_name: 牧云天翊
+    predicate: reigned
+    object_summary: 绍统三十六年继位端威帝，在位四十一年
+    era_phase: 端中后期
+    contradiction_patterns:
+      - "(?:从未|未曾|并未)(?:称帝|继位|登基)"
+      - "幼年早夭|未满十岁而亡"
+    source_work: 年表-端朝 / 九州·天光云影
+
+  - id: af_duan_muyun_xiongjiang_reign
+    subject_id: char_muyun_xiongjiang
+    subject_name: 牧云雄疆
+    predicate: reigned
+    object_summary: 端太祖雪炽原立约后称帝定都天启，在位十一年
+    era_phase: 端初
+    contradiction_patterns:
+      - "(?:从未|未曾|并未)(?:称帝|继位|登基|定都天启)"
+    source_work: 年表-端朝
+
+  - id: af_duan_muyun_shu_assassinated
+    subject_id: char_muyun_shu
+    subject_name: 牧云舒
+    predicate: died_or_assassinated
+    object_summary: 端文帝于景新二十一年花萼楼逆案遇刺崩逝
+    era_phase: 端中
+    contradiction_patterns:
+      - "幸免于难|安享晚年|长寿百岁|终老宫中"
+      - "(?:从未|未曾|并未)(?:遇刺|崩逝|逝世)"
+    source_work: 年表-端朝
+
+  - id: af_duan_huaian_massacre
+    subject_id: evt_huaian_massacre
+    subject_name: 延熙八年鲛军屠城淮安
+    predicate: massacred_or_purged
+    object_summary: 鲛军屠城淮安且绥远侯哥舒世家除爵灭族
+    era_phase: 端中后期
+    contradiction_patterns:
+      - "击退鲛军从未屠城|(?:从未|未曾|并未)屠城|始终保爵"
+    source_work: 年表-端朝
+
+  - id: af_duan_muyun_ping_died
+    subject_id: char_muyun_ping
+    subject_name: 牧云平
+    predicate: died_or_assassinated
+    object_summary: 端太祖长子宸极六年战死年仅21岁，未曾称帝
+    era_phase: 端初
+    contradiction_patterns:
+      - "幸免于难|安享晚年|继位称帝|登基为帝"
+    source_work: 年表-端朝
+
+  - id: af_duan_muyun_sui_usurp
+    subject_id: char_muyun_sui
+    subject_name: 牧云绥
+    predicate: died_or_assassinated
+    object_summary: 同庆三年弑端肃帝自称摄政王，同年十月被杀
+    era_phase: 端中
+    contradiction_patterns:
+      - "稳坐帝位|长寿终老|从未弑君|幸免于难"
+    source_work: 年表-端朝
+
+  - id: af_duan_muyun_hege_short_reign
+    subject_id: char_muyun_hege
+    subject_name: 牧云合戈
+    predicate: died_or_assassinated
+    object_summary: 溥宁十九年继位改元永固，永固元年四月遇弑
+    era_phase: 端末
+    contradiction_patterns:
+      - "在位数十年|终老宫中|安享晚年|幸免于难"
+    source_work: 年表-端朝
+
+  - id: af_duan_muyun_xian_assassinated
+    subject_id: char_muyun_xian
+    subject_name: 牧云显
+    predicate: died_or_assassinated
+    object_summary: 端穆帝绍统三十六年二月被天罗刺杀
+    era_phase: 端中后期
+    contradiction_patterns:
+      - "安享晚年|幸免于难|(?:从未|未曾|并未)(?:遇刺|被刺杀)"
+    source_work: 年表-端朝 / 九州·天光云影

@@ -1,0 +1,94 @@
+era: 九州通史底盘
+era_id: jiuzhou_core
+duration_hint: 跨全九州纪元（太古荒墟至诸朝更迭）
+rules:
+  - id: rule_core_xu_huang
+    name: 荒墟创世理论
+    summary: 墟为精神与虚无之源，荒为物质与凝实之源，星辰为伟大精神碎片所化。
+    era_phases: []
+    contradiction_patterns:
+      - "(?:九州世界|万物)(?:并非|不是)(?:由|源于)墟与荒"
+      - "墟与荒(?:并不存在|从未存在)"
+    source_ref: 九州宏观设定/荒墟理论
+
+  - id: rule_core_twelve_stars
+    name: 十二主星体系
+    summary: 传统十二主星为太阳、谷玄、明月、暗月、郁非、亘白、印池、填盍、岁正、密罗、寰化、裂章。
+    era_phases: []
+    contradiction_patterns:
+      - "十二主星(?:并不存在|从来没有|只有十颗)"
+    source_ref: 九州宏观设定/十二主星
+
+  - id: rule_core_astrology_laws
+    name: 星相学与星命基础
+    summary: 星辰运行规律牵动生灵气质与命运，星相学为九州算学与基础力学之源。
+    era_phases: []
+    contradiction_patterns:
+      - "(?:九州|天地)并无星命(?:之说|可言)"
+    source_ref: 九州宏观设定/星相学
+
+  - id: rule_core_arcana_source
+    name: 秘术星辰感应法则
+    summary: 秘术师通过精神力感应特定主星之力施展秘术，受精神消耗与星象契机制约。
+    era_phases: []
+    contradiction_patterns:
+      - "秘术(?:无需|不借)星辰(?:之力|感应)"
+    source_ref: 九州宏观设定/秘术
+
+  - id: rule_core_three_continents
+    name: 三陆九州地理拓扑
+    summary: 晁末海浸后九州分北陆（殇瀚宁）、东陆（中宛越澜）、西陆（云雷），共九州。
+    era_phases: []
+    contradiction_patterns:
+      - "(?:九州|大地)共有(?:十|十一|十二)州"
+      - "(?:北陆|东陆|西陆)并无(?:划分|九州)"
+    source_ref: 九州宏观设定/地理总表
+
+  - id: rule_core_yuzu_biology
+    name: 羽族生理法则
+    summary: 羽族骨骼中空轻盈，成年经羽歇方能展翼凝飞，并非随时凭空御物飞行。
+    era_phases: []
+    contradiction_patterns:
+      - "羽族(?:骨骼沉重如铁|生来不能飞|无需羽歇即可永飞)"
+    source_ref: 九州宏观设定/羽族
+
+  - id: rule_core_heluo_traits
+    name: 河络种族特性
+    summary: 河络矮小强健，擅地下营建、冶炼、齿轮与精密机关，久居幽暗而不喜强日光。
+    era_phases: []
+    contradiction_patterns:
+      - "河络(?:身高丈余|身材高大胜夸父|不通机关冶炼)"
+    source_ref: 九州宏观设定/河络
+
+  - id: rule_core_kuafu_traits
+    name: 夸父种族特性
+    summary: 夸父主居北陆殇州，身材高大伟岸、体能卓绝，然人口稀少而渐趋式微。
+    era_phases: []
+    contradiction_patterns:
+      - "夸父(?:身材矮小如侏儒|自古聚居南海)"
+    source_ref: 九州宏观设定/夸父
+
+  - id: rule_core_jiaoren_traits
+    name: 鲛人种族特性
+    summary: 鲛人栖于海域水乡，善水性与纺织鲛绡，有泣泪成珠之特质。
+    era_phases: []
+    contradiction_patterns:
+      - "鲛人(?:世居沙漠|自古不识水性|从未织出鲛绡)"
+    source_ref: 九州宏观设定/鲛人
+
+  - id: rule_core_meizu_traits
+    name: 魅族种族特性
+    summary: 魅为天地精神游丝凝聚而成之意识体，无固定实体，可凝身或依附宿体。
+    era_phases: []
+    contradiction_patterns:
+      - "魅族(?:天生有固定血肉之躯|并非精神生命)"
+    source_ref: 九州宏观设定/魅
+
+  - id: rule_core_dynasty_order
+    name: 九州正史王朝更替序
+    summary: 东陆正史主干王朝序为：燹朝、晁朝、贲朝、胤朝、燮朝、晟朝、端朝、徵朝。
+    era_phases: []
+    contradiction_patterns:
+      - "(?:端朝|大端)(?:建立于|紧接于)晁朝之前"
+      - "(?:晁朝|胤朝)(?:建于|晚于)端朝之后"
+    source_ref: 九州宏观设定/历史年表

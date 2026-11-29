@@ -1,0 +1,189 @@
+era: 端朝
+era_id: duan
+events:
+  - id: evt_xuechiyuan
+    name: 雪炽原之战与双雄盟约
+    aliases: ["雪炽原盟约", "雪炽原峰会"]
+    era_phase: 端初
+    phase_order: 1
+    location: 雪炽原
+    world_state_effect: 牧云与穆如结盟跨海入东陆，约定先入天启者为帝。
+    locked_keywords: ["雪炽原盟约", "雪炽原峰会"]
+    forbid_before_phase_order: 1
+    source_work: 端朝历史公设
+
+  - id: evt_duan_founding
+    name: 端太祖入天启建端朝
+    aliases: ["端朝建国"]
+    era_phase: 端初
+    phase_order: 1
+    location: 天启城
+    world_state_effect: 牧云雄疆定鼎天启，确立牧云治国、穆如掌兵制度。
+    locked_keywords: ["端太祖建国"]
+    forbid_before_phase_order: 1
+    source_work: 端朝历史公设
+
+  - id: evt_taihua_pact
+    name: 太华殿之盟与冰镜台封爵
+    aliases: ["太华殿之盟", "冰镜台封爵"]
+    era_phase: 端初
+    phase_order: 1
+    location: 天启城
+    world_state_effect: 宸极年间牧云与穆如定下世盟，并于冰镜台封五公九侯。
+    locked_keywords: ["太华殿之盟", "冰镜台封爵"]
+    forbid_before_phase_order: 1
+    source_work: 年表-端朝
+
+  - id: evt_baidi_incident
+    name: 百狄之变与滁潦海之战
+    aliases: ["百狄之变", "滁潦海之战"]
+    era_phase: 端初
+    phase_order: 1
+    location: 越州
+    world_state_effect: 隆治十三年穆如氏七支男丁重创，次年剿灭晟朝海上残余势力。
+    locked_keywords: ["百狄之变", "滁潦海之战"]
+    forbid_before_phase_order: 1
+    source_work: 年表-端朝
+
+  - id: evt_butiansuo
+    name: 后隆治补天梭时代
+    aliases: ["补天梭时代", "第二次密王之乱"]
+    era_phase: 端中
+    phase_order: 2
+    location: 天启城
+    world_state_effect: 章帝崩逝后穆如清旻监国，发生第二次密王之乱。
+    locked_keywords: ["补天梭时代", "第二次密王之乱"]
+    forbid_before_phase_order: 2
+    source_work: 年表-端朝
+
+  - id: evt_thirty_year_chaos
+    name: 花萼楼逆案与三十年之乱
+    aliases: ["花萼楼逆案", "三十年之乱"]
+    era_phase: 端中
+    phase_order: 2
+    location: 天启城
+    world_state_effect: 景新二十一年端文帝遇刺引发三王之难，直至端武帝平定。
+    locked_keywords: ["花萼楼逆案", "三十年之乱", "三王之难"]
+    forbid_before_phase_order: 2
+    source_work: 年表-端朝
+
+  - id: evt_huaian_massacre
+    name: 延熙八年鲛军屠城淮安
+    aliases: ["淮安屠城"]
+    era_phase: 端中后期
+    phase_order: 2.5
+    location: 越州
+    world_state_effect: 延熙年间鲛军突袭海晏并屠城淮安，绥远侯哥舒世家除爵灭族。
+    locked_keywords: ["鲛军屠城淮安", "淮安屠城", "海晏之袭"]
+    forbid_before_phase_order: 2.5
+    source_work: 年表-端朝
+
+  - id: evt_shaotong_assassination
+    name: 绍统末年天罗刺杀端穆帝
+    aliases: ["端穆帝遇刺", "绍统之变"]
+    era_phase: 端中后期
+    phase_order: 2.5
+    location: 天启城
+    world_state_effect: 绍统三十六年端穆帝被天罗刺杀，十六岁牧云天翊继位。
+    locked_keywords: ["端穆帝遇刺", "绍统之变"]
+    forbid_before_phase_order: 2.5
+    source_work: 年表-端朝
+
+  - id: evt_yinrong_incident
+    name: 银容之变与牧云勤中秘术
+    aliases: ["银容之变"]
+    era_phase: 端末
+    phase_order: 3
+    location: 天启城
+    world_state_effect: 银容陨落、牧云勤瘫痪并引发皇位继承与星命危机。
+    locked_keywords: ["银容之变", "牧云勤瘫痪"]
+    forbid_before_phase_order: 3
+    source_work: 九州·海上牧云记
+
+  - id: evt_shuofeng_massacre
+    name: 硕风部遇难
+    aliases: ["穆如铁骑屠硕风"]
+    era_phase: 端末
+    phase_order: 3
+    location: 瀚州
+    world_state_effect: 硕风部遭穆如铁骑重创，埋下瀚州起兵伏线。
+    locked_keywords: ["硕风部遇难", "穆如铁骑屠硕风"]
+    forbid_before_phase_order: 3
+    source_work: 九州·海上牧云记
+
+  - id: evt_yewang_rebellion
+    name: 邺王之乱与穆如流放
+    aliases: ["邺王之乱", "穆如流放"]
+    era_phase: 端末
+    phase_order: 3
+    location: 天启城
+    world_state_effect: 牧云栾谋逆败露与衡云关兵败致穆如世家流放殇州。
+    locked_keywords: ["邺王之乱", "穆如流放", "穆如氏被流放", "衡云关兵败", "穆如流放殇州"]
+    forbid_before_phase_order: 3
+    source_work: 九州·海上牧云记
+
+  - id: evt_duan_split
+    name: 东西端分裂（西端立于宛州、东端守中州）
+    aliases: ["东西端分裂"]
+    era_phase: 东西端分裂期
+    phase_order: 4
+    location: 宛州
+    world_state_effect: 穆如寒江据宛州立西端，牧云涣于天启守东端。
+    locked_keywords: ["西端", "东端", "东西端分裂", "宛州建西端"]
+    forbid_before_phase_order: 4
+    source_work: 端朝末年史纲公设
+
+  - id: evt_lurong_case
+    name: 卢容逆案与容远氏案
+    aliases: ["卢容逆案", "容远案"]
+    era_phase: 端初
+    phase_order: 1
+    location: 天启城
+    world_state_effect: 宸极八年发卢容逆案与容远氏“光复晟朝”案、卢彦部灭，次年容远案平反。
+    locked_keywords: ["卢容逆案", "容远氏光复晟朝案", "卢彦部灭"]
+    forbid_before_phase_order: 1
+    source_work: 年表-端朝
+
+  - id: evt_miwang_rebellion_1
+    name: 第一次密王之乱
+    aliases: []
+    era_phase: 端初
+    phase_order: 1
+    location: 天启城
+    world_state_effect: 隆治二十一年平定密王之乱，崇治侯熹彦氏灭族除爵。
+    locked_keywords: ["第一次密王之乱", "熹彦氏灭族"]
+    forbid_before_phase_order: 1
+    source_work: 年表-端朝
+
+  - id: evt_yuewang_chengxi
+    name: 悦王之乱与承禧之乱
+    aliases: ["悦王之乱", "承禧之乱"]
+    era_phase: 端中
+    phase_order: 2
+    location: 天启城
+    world_state_effect: 景新三年肃宇侯林氏、景新十年平海侯杨氏相继灭族除爵，原五公九侯体系动摇。
+    locked_keywords: ["悦王之乱", "承禧之乱"]
+    forbid_before_phase_order: 2
+    source_work: 年表-端朝
+
+  - id: evt_dongshi_ruan_case
+    name: 正元六年阮嗣宗东市案
+    aliases: ["正元东市案"]
+    era_phase: 端中
+    phase_order: 2
+    location: 天启城
+    world_state_effect: 正元六年六月阮嗣宗以煽动宗室罪在天启东市就刑。
+    locked_keywords: ["阮嗣宗东市就刑", "正元东市案"]
+    forbid_before_phase_order: 2
+    source_work: 年表-端朝
+
+  - id: evt_yinglin_palace_fire
+    name: 端末天启战火与霙琳宫焚毁
+    aliases: ["霙琳宫焚毁", "旧天启焚毁"]
+    era_phase: 东西端分裂期
+    phase_order: 4
+    location: 天启城
+    world_state_effect: 牧云笙退出天启前后，旧天启与霙琳宫毁于北陆及诸军战火。
+    locked_keywords: ["霙琳宫焚毁", "天启沉没", "天启焚毁"]
+    forbid_before_phase_order: 4
+    source_work: 九州·斛珠夫人回溯 / 年表-九纪元版

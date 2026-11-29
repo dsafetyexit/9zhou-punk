@@ -1,0 +1,1592 @@
+era: 端朝
+era_id: duan
+entities:
+  # =========================================================================
+  # Policy: forbid_use — 《九州·海上牧云记》(今何在) 私有角色禁碰清单
+  # =========================================================================
+  - id: char_muyun_sheng
+    name: 牧云笙
+    aliases: ["端隐帝", "牧雲笙"]
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末", "东西端分裂期"]
+    faction_id: fac_muyun
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 原著主角，半人半魅皇子。
+
+  - id: char_muru_hanjiang
+    name: 穆如寒江
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末", "东西端分裂期"]
+    faction_id: fac_muru
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 原著主角，穆如槊三子，后立西端。
+
+  - id: char_shuofeng_heye
+    name: 硕风和叶
+    aliases: ["铁沁", "碩風和葉"]
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末", "东西端分裂期"]
+    faction_id: fac_tribe_shuofeng
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 原著主角，硕风部继承人与瀚州铁沁。
+
+  - id: char_muyun_qin
+    name: 牧云勤
+    aliases: ["牧雲勤"]
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_muyun
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 端朝末期皇帝。
+
+  - id: char_yinrong
+    name: 银容
+    aliases: ["银容妃", "銀容", "銀容妃"]
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_meizu
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 魅族妃子，牧云笙生母。
+
+  - id: char_muyun_luan
+    name: 牧云栾
+    aliases: ["邺王", "牧雲欒", "鄴王"]
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_muyun
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 端朝宗室邺王，端末乱局推手。
+
+  - id: char_muyun_de
+    name: 牧云德
+    aliases: ["牧雲德"]
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_muyun
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 牧云栾之子。
+
+  - id: char_muyun_han
+    name: 牧云寒
+    aliases: ["牧雲寒"]
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_muyun
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 牧云勤大皇子。
+
+  - id: char_muyun_lu
+    name: 牧云陆
+    aliases: ["牧雲陸"]
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_muyun
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 端朝皇室宗亲二皇子线角色。
+
+  - id: char_muyun_hege
+    name: 牧云合戈
+    aliases: ["牧雲合戈"]
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_muyun
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 南枯明仪之子，曾短促篡位。
+
+  - id: char_muyun_yanshuang
+    name: 牧云严霜
+    aliases: ["牧云颜霜", "牧雲嚴霜"]
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_muyun
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 端朝皇族女将，羽林军统领线。
+
+  - id: char_muyun_huan
+    name: 牧云涣
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末", "东西端分裂期"]
+    faction_id: fac_muyun
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 牧云笙弃位后承接东端之宗室。
+
+  - id: char_muru_shuo
+    name: 穆如槊
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_muru
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 穆如世家大将军。
+
+  - id: char_muru_hanchuan
+    name: 穆如寒川
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_muru
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 穆如槊长子。
+
+  - id: char_muru_hanshan
+    name: 穆如寒山
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_muru
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 穆如槊次子。
+
+  - id: char_shuofeng_da
+    name: 硕风达
+    aliases: ["碩風達"]
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_tribe_shuofeng
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 硕风部首领，硕风和叶之父。
+
+  - id: char_longge_danzhu
+    name: 龙格丹珠
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_tribe_longge
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 硕风和叶之母。
+
+  - id: char_shuofeng_suhe
+    name: 硕风苏赫
+    aliases: ["碩風蘇赫"]
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_tribe_shuofeng
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 硕风部年轻萨满。
+
+  - id: char_helan_tieyuan
+    name: 赫兰铁辕
+    aliases: ["赫蘭鐵轅"]
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_tribe_helan
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 赫兰部首领。
+
+  - id: char_helan_tieduo
+    name: 赫兰铁朵
+    aliases: ["赫蘭鐵朵"]
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_tribe_helan
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 赫兰铁辕之妹。
+
+  - id: char_suqin_ziyan
+    name: 速沁紫炎
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_tribe_suqin
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 速沁部女君主。
+
+  - id: char_su_yuning
+    name: 苏语凝
+    aliases: ["蘇語凝"]
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末", "东西端分裂期"]
+    faction_id: fac_muyun
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 牧云皇朝星命皇后预言角色。
+
+  - id: char_nanku_mingyi
+    name: 南枯明仪
+    aliases: ["南枯皇后", "南枯明儀"]
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_muyun
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 牧云勤皇后。
+
+  - id: char_nanku_yueli
+    name: 南枯月漓
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_muyun
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 南枯明仪侄女。
+
+  - id: char_panxi
+    name: 盼兮
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_meizu
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 海上魅灵，牧云笙红颜。
+
+  - id: char_mo_xiansheng
+    name: 墨先生
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_chenyue
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 辰月教核心长老，牧云笙与牧云德线反派角色。
+
+  - id: char_muru_ping
+    name: 穆如屏
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_muru
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 穆如槊之妹，牧云栾之妻、牧云德生母。
+
+  - id: char_nanku_qi
+    name: 南枯祺
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_muyun
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 南枯明仪之兄，南枯月漓之父。
+
+  - id: char_muyun_yan
+    name: 牧云嫣
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_muru
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 牧云勤之妹，穆如槊之妻、穆如寒江之母。
+
+  - id: char_jin_zhuhai
+    name: 金珠海
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_tribe_shuofeng
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 硕风和叶第一任妻子。
+
+  - id: char_muru_jinji
+    name: 穆如金吉
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_muru
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 瀚州行商，金珠海之父。
+
+  - id: char_ji_yuncong
+    name: 姬昀璁
+    aliases: ["姬公主"]
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_tianluo
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 皇城地下前朝晟朝遗脉姬公主。
+
+  - id: char_long_jinhuan
+    name: 龙锦焕
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_tianluo
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 天罗堂堂主，半人半魅。
+
+  - id: char_lan_yuer
+    name: 兰钰儿
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_muyun
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 牧云笙贴身侍女。
+
+  - id: char_yu_xinji
+    name: 虞心忌
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_muru
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 龙骧将军，穆如家将。
+
+  - id: char_gu_songtuo
+    name: 孤松拓
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_muyun
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 牧云银甲军将领，奉旨管理瀚州诸部。
+
+  - id: char_heshu_hongling
+    name: 和术红玲
+    aliases: ["红鸟阿姆"]
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_tribe_heshu
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 和术部红袍女巫。
+
+  - id: char_heshu_zhuozhuo
+    name: 和术卓卓
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_tribe_heshu
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 和术红玲之父。
+
+  - id: char_ling_heqing
+    name: 苓鹤清
+    aliases: ["苓鶴清"]
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_muyun
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 皇极经天派圣师。
+
+  - id: char_lu_ranqing
+    name: 路然轻
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_yuzu
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 羽族之王线角色。
+
+  - id: char_longge_kun
+    name: 龙格鲲
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端末"]
+    faction_id: fac_tribe_longge
+    owner_work: 九州·海上牧云记
+    owner_author: 今何在
+    notes: 龙格部猎人。
+
+  # =========================================================================
+  # Policy: forbid_use — 《九州·天光云影》(楚惜刀) 私有角色禁碰清单
+  # =========================================================================
+  - id: char_muyun_tianyi
+    name: 牧云天翊
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端中后期"]
+    faction_id: fac_muyun
+    owner_work: 九州·天光云影
+    owner_author: 楚惜刀
+    notes: 《天光云影》核心牧云皇族角色。
+
+  - id: char_muru_mingguang
+    name: 穆如明光
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端中后期"]
+    faction_id: fac_muru
+    owner_work: 九州·天光云影
+    owner_author: 楚惜刀
+    notes: 《天光云影》核心穆如世家角色。
+
+  - id: char_feng_xiangyun
+    name: 风翔云
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端中后期"]
+    faction_id: fac_yuzu
+    owner_work: 九州·天光云影
+    owner_author: 楚惜刀
+    notes: 《天光云影》核心羽族角色。
+
+  - id: char_ying_ruomei
+    name: 影若眉
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端中后期"]
+    faction_id: fac_tianluo
+    owner_work: 九州·天光云影
+    owner_author: 楚惜刀
+    notes: 《天光云影》核心神秘女子角色。
+
+  - id: char_muyun_jinliang
+    name: 牧云锦亮
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端中后期"]
+    faction_id: fac_muyun
+    owner_work: 九州·天光云影
+    owner_author: 楚惜刀
+    notes: 《天光云影》核心牧云皇族角色。
+
+  - id: char_muru_hengkong
+    name: 穆如横空
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端中后期"]
+    faction_id: fac_muru
+    owner_work: 九州·天光云影
+    owner_author: 楚惜刀
+    notes: 《天光云影》核心穆如世家角色。
+
+  # =========================================================================
+  # Policy: forbid_use — 《年表-端朝》所载其余已发表端朝作品私有角色
+  # =========================================================================
+  - id: char_muyun_jiao
+    name: 牧云礁
+    aliases: ["铁末流夜"]
+    kind: character
+    policy: forbid_use
+    era_phases: ["端中"]
+    faction_id: fac_muyun
+    owner_work: 九州·孤鸿
+    owner_author: 小青
+    notes: 正元二十二年进入定王府，鲛族名铁末流夜。
+
+  - id: char_ruan_sizong
+    name: 阮嗣宗
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端中"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝正史作品线
+    owner_author: 端朝编年作者群
+    notes: 正元六年东市案相关历史人物。
+
+  - id: char_luo_shuyan
+    name: 洛书嫣
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端中"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝正史作品线
+    owner_author: 端朝编年作者群
+    notes: 端文帝牧云舒嫡妃，追封孝懿皇后。
+
+  - id: char_yujing_chu
+    name: 禹静楚
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端中"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝正史作品线
+    owner_author: 端朝编年作者群
+    notes: 端肃帝皇后，端悼帝与端武帝生母。
+
+  - id: char_muru_yueheng
+    name: 穆如月恒
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端初"]
+    faction_id: fac_muru
+    owner_work: 年表-端朝正史作品线
+    owner_author: 端朝编年作者群
+    notes: 端章帝皇后，谥孝淑。
+
+  - id: char_shen_rong
+    name: 沈荣
+    aliases: []
+    kind: character
+    policy: forbid_use
+    era_phases: ["端中"]
+    faction_id: fac_muyun
+    owner_work: 九州·孤鸿
+    owner_author: 小青
+    notes: 正元二十二年将牧云礁（铁末流夜）带至定王府。
+
+  # =========================================================================
+  # Policy: background_fact_only — 建朝祖辈、历代帝王与五公九侯初代功臣
+  # =========================================================================
+  - id: char_muyun_xiongjiang
+    name: 牧云雄疆
+    aliases: ["端太祖"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_muyun
+    owner_work: 端朝历史公设
+    owner_author: 九州设定组
+    notes: 端朝开国皇帝，在位十一年。
+
+  - id: char_muru_tiantong
+    name: 穆如天彤
+    aliases: ["牧如天彤"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_muru
+    owner_work: 端朝历史公设
+    owner_author: 九州设定组
+    notes: 穆如世家开国先祖，谥圣武王。
+
+  - id: char_muyun_zhi
+    name: 牧云直
+    aliases: ["端桓祖"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 端朝第二代皇帝，改元永靖，在位二十二年。
+
+  - id: char_muyun_chang
+    name: 牧云昶
+    aliases: ["端庄帝"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 端朝第三代皇帝，改元兴阜，在位不足七年。
+
+  - id: char_muyun_wuning
+    name: 牧云无佞
+    aliases: ["端章帝", "牧云无侫"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 端朝第四代皇帝，改元隆治，在位四十四年。
+
+  - id: char_muru_yang
+    name: 穆如扬
+    aliases: ["牧如扬"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_muru
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 穆如天彤之子，永靖年间继任大将军，谥武孝。
+
+  - id: char_muru_qingmin
+    name: 穆如清旻
+    aliases: []
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_muru
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 隆治年间皇后并曾监国，谥孝贞。
+
+  - id: char_muru_pixian
+    name: 穆如丕显
+    aliases: []
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初", "端中"]
+    faction_id: fac_muru
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 百狄之变后穆如遗腹子，袭大将军并辅政，谥武恪。
+
+  - id: char_muyun_shu
+    name: 牧云舒
+    aliases: ["端文帝"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端中"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 年号景新，在位二十一年，崩于花萼楼逆案。
+
+  - id: char_muyun_wen
+    name: 牧云闻
+    aliases: ["端肃帝"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端中"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 改元同庆，三十年之乱初期遇害。
+
+  - id: char_muyun_chengjing
+    name: 牧云承靖
+    aliases: ["端悼帝"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端中"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 同庆三年幼龄继位，改元至顺，在位四月。
+
+  - id: char_muyun_chen
+    name: 牧云忱
+    aliases: ["端元帝", "牧云让"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端中"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 原名牧云让，改元祺和，在位十一年。
+
+  - id: char_muyun_chenglie
+    name: 牧云承烈
+    aliases: ["端恭帝"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端中"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 改元瑞临，在位五年后禅让遇害。
+
+  - id: char_muyun_yifei
+    name: 牧云一飞
+    aliases: ["端幽帝"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端中"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 改元龙昌，在位十二年，为牧云承则所诛。
+
+  - id: char_muyun_chengze
+    name: 牧云承则
+    aliases: ["端武帝"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端中"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 结束三十年之乱，改元正元，在位三十三年。
+
+  - id: char_muyun_jian
+    name: 牧云简
+    aliases: ["端宣帝"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端中", "端中后期"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 改元延熙，在位十三年，期间发生鲛军屠城淮安。
+
+  - id: char_muyun_pan
+    name: 牧云磐
+    aliases: ["端和帝"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端中"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 改元嘉定，在位不足四年病逝无子。
+
+  - id: char_muyun_xian
+    name: 牧云显
+    aliases: ["端穆帝"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端中后期"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 改元绍统，在位三十六年，被天罗刺杀。
+
+  - id: char_muyun_li
+    name: 牧云砺
+    aliases: ["端襄帝"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端中后期"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 端穆帝辅政伯父，后追谥端襄帝。
+
+  - id: char_muyun_gang
+    name: 牧云纲
+    aliases: ["端废帝"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端中后期"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 牧云天翊次子，改元咸成，在位三年被废。
+
+  - id: char_muyun_wei
+    name: 牧云维
+    aliases: ["端毅帝"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端中后期"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 牧云天翊六子，改元清德，牧云勤之父。
+
+  - id: char_founder_yemo
+    name: 叶默氏
+    aliases: ["襄国公"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_wugong_jiuhou
+    owner_work: 荦荦大端
+    owner_author: 苏冰
+    notes: 端朝开国五公之一初代襄国公。
+
+  - id: char_founder_jiang_bingjun
+    name: 江秉钧
+    aliases: ["翼国公"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_wugong_jiuhou
+    owner_work: 荦荦大端
+    owner_author: 苏冰
+    notes: 端朝开国五公之一初代翼国公。
+
+  - id: char_founder_cheng_xianyun
+    name: 程显允
+    aliases: ["安国公"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_wugong_jiuhou
+    owner_work: 荦荦大端
+    owner_author: 苏冰
+    notes: 端朝开国五公之一初代安国公。
+
+  - id: char_founder_yujing
+    name: 禹静氏
+    aliases: ["兴国公"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_wugong_jiuhou
+    owner_work: 荦荦大端
+    owner_author: 苏冰
+    notes: 端朝开国五公之一初代兴国公。
+
+  - id: char_founder_heba_suizhi
+    name: 贺拔绥之
+    aliases: ["成国公"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_wugong_jiuhou
+    owner_work: 荦荦大端
+    owner_author: 苏冰
+    notes: 端朝开国五公之一初代成国公。
+
+  - id: char_founder_geshu_ye
+    name: 哥舒夜
+    aliases: ["绥远侯"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_wugong_jiuhou
+    owner_work: 荦荦大端
+    owner_author: 苏冰
+    notes: 端朝开国九侯之一初代绥远侯。
+
+  - id: char_founder_gao_yangzhi
+    name: 高仰止
+    aliases: ["定疆侯"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_wugong_jiuhou
+    owner_work: 荦荦大端
+    owner_author: 苏冰
+    notes: 端朝开国九侯之一初代定疆侯。
+
+  - id: char_founder_feng_deyin
+    name: 冯德音
+    aliases: ["顺天侯"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_wugong_jiuhou
+    owner_work: 荦荦大端
+    owner_author: 苏冰
+    notes: 端朝开国九侯之一初代顺天侯。
+
+  - id: char_founder_lin_guowei
+    name: 林国维
+    aliases: ["肃宇侯"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_wugong_jiuhou
+    owner_work: 荦荦大端
+    owner_author: 苏冰
+    notes: 端朝开国九侯之一初代肃宇侯。
+
+  - id: char_founder_lu_yingyang
+    name: 路鹰扬
+    aliases: ["冠军侯"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_wugong_jiuhou
+    owner_work: 荦荦大端
+    owner_author: 苏冰
+    notes: 端朝开国九侯之一初代冠军侯。
+
+  - id: char_founder_meng_lingyi
+    name: 孟灵仪
+    aliases: ["惠民侯"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_wugong_jiuhou
+    owner_work: 荦荦大端
+    owner_author: 苏冰
+    notes: 端朝开国九侯之一初代惠民侯。
+
+  - id: char_founder_yang_weiqi
+    name: 杨维骐
+    aliases: ["平海侯"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_wugong_jiuhou
+    owner_work: 荦荦大端
+    owner_author: 苏冰
+    notes: 端朝开国九侯之一初代平海侯。
+
+  - id: char_founder_xiyan_siwei
+    name: 熹彦思危
+    aliases: ["崇治侯"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_wugong_jiuhou
+    owner_work: 荦荦大端
+    owner_author: 苏冰
+    notes: 端朝开国九侯之一初代崇治侯。
+
+  - id: char_founder_mu_yanxi
+    name: 慕雁西
+    aliases: ["常胜侯", "慕燕西"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_wugong_jiuhou
+    owner_work: 荦荦大端
+    owner_author: 苏冰
+    notes: 端朝开国九侯之一初代常胜侯。
+
+  # =========================================================================
+  # Policy: background_fact_only — 《年表-端朝》《牧云氏家族》《镇平侯苏氏世家》历史人物
+  # =========================================================================
+  - id: char_yujing_hong
+    name: 禹静泓
+    aliases: []
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 端太祖皇后，宸极元年追封孝穆。
+
+  - id: char_muru_tianlin
+    name: 穆如天霖
+    aliases: []
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_muru
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 宸极三年册立为端太祖皇后。
+
+  - id: char_muyun_yilan
+    name: 牧云依兰
+    aliases: []
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 宸极三年嫁与穆如天彤。
+
+  - id: char_muyun_ping
+    name: 牧云平
+    aliases: ["穆云平"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝 / 牧云氏家族
+    owner_author: 九州设定组
+    notes: 端太祖长子，宸极六年战死，年仅21岁。
+
+  - id: char_muru_juan
+    name: 穆如娟
+    aliases: ["穆如绢"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_muru
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 穆如天彤之女，端桓祖嫡后，谥孝安。
+
+  - id: char_yemo_shuli
+    name: 叶默淑离
+    aliases: []
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 端桓祖皇后，隆治四十二年崩逝，谥孝恭。
+
+  - id: char_muru_zhaoming
+    name: 穆如昭明
+    aliases: []
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_muru
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 穆如扬之子，隆治二年继任大将军。
+
+  - id: char_muru_dihua
+    name: 穆如棣华
+    aliases: []
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_muru
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 隆治十七年代署大将军印。
+
+  - id: char_luo_yingqian
+    name: 洛英潜
+    aliases: []
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 文成阁大学士，洛书嫣之父。
+
+  - id: char_muyun_cong
+    name: 牧云从
+    aliases: []
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端初", "端中"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝 / 牧云氏家族
+    owner_author: 九州设定组
+    notes: 端章帝皇次子，隆治三十八年失踪。
+
+  - id: char_heba_xu
+    name: 贺拔序
+    aliases: []
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端中"]
+    faction_id: fac_wugong_jiuhou
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 景新三年悦王之乱中免职软禁之成国公。
+
+  - id: char_muyun_sui
+    name: 牧云绥
+    aliases: []
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端中"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝 / 牧云氏家族
+    owner_author: 九州设定组
+    notes: 端文帝第三子，同庆三年弑端肃帝后同年被杀。
+
+  - id: char_su_jingrui
+    name: 苏竞睿
+    aliases: []
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端中"]
+    faction_id: fac_wugong_jiuhou
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 忠勇侯，同庆三年灭族除爵。
+
+  - id: char_muru_weizhe
+    name: 穆如维哲
+    aliases: []
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端中"]
+    faction_id: fac_muru
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 穆如丕显之子，同庆三年袭封大将军。
+
+  - id: char_muyun_chengxun
+    name: 牧云承勋
+    aliases: []
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端中"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝 / 牧云氏家族
+    owner_author: 九州设定组
+    notes: 端肃帝第四子。
+
+  - id: char_muru_chan
+    name: 穆如婵
+    aliases: []
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端中"]
+    faction_id: fac_muru
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 端元帝牧云忱皇后。
+
+  - id: char_muyun_chengyu
+    name: 牧云承宇
+    aliases: []
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端中"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝 / 牧云氏家族
+    owner_author: 九州设定组
+    notes: 牧云绥之子，祺和十一年暗杀端元帝。
+
+  - id: char_muru_ye
+    name: 穆如烨
+    aliases: []
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端中"]
+    faction_id: fac_muru
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 端武帝皇后。
+
+  - id: char_muru_xidai
+    name: 穆如洗黛
+    aliases: []
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端中"]
+    faction_id: fac_muru
+    owner_work: 年表-端朝
+    owner_author: 九州设定组
+    notes: 端和帝皇后，嘉定元年病逝。
+
+  - id: char_muyun_yixiao
+    name: 牧云一啸
+    aliases: []
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端中", "端中后期"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝 / 牧云氏家族
+    owner_author: 九州设定组
+    notes: 端肃帝第四子，牧云砺之祖、牧云显曾祖。
+
+  - id: char_muyun_xing
+    name: 牧云硎
+    aliases: []
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端中后期"]
+    faction_id: fac_muyun
+    owner_work: 年表-端朝 / 牧云氏家族
+    owner_author: 九州设定组
+    notes: 端穆帝牧云显生父。
+
+  - id: char_su_mufeng
+    name: 苏慕风
+    aliases: ["清江侯"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端中"]
+    faction_id: fac_zhenping_su
+    owner_work: 镇平侯苏氏世家
+    owner_author: 九州设定组
+    notes: 清江侯，迎娶穆如桑若，镇平侯苏氏重要先祖。
+
+  - id: char_muru_sangruo
+    name: 穆如桑若
+    aliases: []
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端中"]
+    faction_id: fac_muru
+    owner_work: 镇平侯苏氏世家
+    owner_author: 九州设定组
+    notes: 下嫁清江侯苏慕风的穆如女子。
+
+  - id: char_su_wenyu
+    name: 苏文郁
+    aliases: ["镇平侯"]
+    kind: character
+    policy: background_fact_only
+    era_phases: ["端中"]
+    faction_id: fac_zhenping_su
+    owner_work: 镇平侯苏氏世家
+    owner_author: 九州设定组
+    notes: 获封镇平侯之苏氏宗族成员。
+
+  # =========================================================================
+  # Policy: open_canon — 可公开复用的九州地理与宏观势力底盘
+  # =========================================================================
+  - id: loc_tianqi
+    name: 天启城
+    aliases: ["天启"]
+    kind: location
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 端朝帝都，由荒城、墟城、皇城构成。
+
+  - id: loc_zhongzhou
+    name: 中州
+    aliases: []
+    kind: location
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 东陆核心之州。
+
+  - id: loc_wanzhou
+    name: 宛州
+    aliases: []
+    kind: location
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 东陆重州，分裂期西端立都之地。
+
+  - id: loc_hanzhou
+    name: 瀚州
+    aliases: []
+    kind: location
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 北陆游牧八部故土。
+
+  - id: loc_yuezhou
+    name: 越州
+    aliases: []
+    kind: location
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 东陆东南沿海大州。
+
+  - id: loc_lanzhou
+    name: 澜州
+    aliases: []
+    kind: location
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 东陆北部山林之州，羽族重要聚居区。
+
+  - id: loc_ningzhou
+    name: 宁州
+    aliases: []
+    kind: location
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 东陆西北大州，羽族古国所在。
+
+  - id: loc_shangzhou
+    name: 殇州
+    aliases: []
+    kind: location
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 北陆极寒之地，夸父原乡之一。
+
+  - id: loc_yunzhou
+    name: 云州
+    aliases: []
+    kind: location
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 东陆南部大州。
+
+  - id: loc_leizhou
+    name: 雷州
+    aliases: []
+    kind: location
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 东陆多雷泽丘陵之州。
+
+  - id: loc_tiantuo_strait
+    name: 天拓海峡
+    aliases: []
+    kind: location
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 分隔北陆与东陆之海峡。
+
+  - id: loc_xuechiyuan
+    name: 雪炽原
+    aliases: []
+    kind: location
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 牧云与穆如决战并订立双雄盟约之地。
+
+  - id: fac_muyun
+    name: 牧云皇族
+    aliases: ["牧云氏"]
+    kind: faction
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 端朝执政皇族。
+
+  - id: fac_muru
+    name: 穆如世家
+    aliases: ["穆如氏"]
+    kind: faction
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 端朝世代掌军名门。
+
+  - id: fac_muru_cavalry
+    name: 穆如铁骑
+    aliases: ["穆如鐵騎"]
+    kind: faction
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 穆如世家统领的大端精锐骑兵。
+
+  - id: fac_hanzhou_eight_tribes
+    name: 瀚州八部
+    aliases: []
+    kind: faction
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 北陆瀚州八大游牧部族统称。
+
+  - id: fac_tribe_shuofeng
+    name: 硕风部
+    aliases: []
+    kind: faction
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 瀚州八部之一，善骑兵。
+
+  - id: fac_tribe_helan
+    name: 赫兰部
+    aliases: []
+    kind: faction
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 瀚州八部之一，善骑兵。
+
+  - id: fac_tribe_longge
+    name: 龙格部
+    aliases: []
+    kind: faction
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 瀚州八部之一，善弓箭。
+
+  - id: fac_tribe_suqin
+    name: 速沁部
+    aliases: []
+    kind: faction
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 瀚州八部之一，善工兵与步战。
+
+  - id: fac_tribe_kusu
+    name: 苦速部
+    aliases: []
+    kind: faction
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 瀚州八部之一，善步兵。
+
+  - id: fac_tribe_danyao
+    name: 丹尧部
+    aliases: []
+    kind: faction
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 瀚州八部之一，善秘术。
+
+  - id: fac_tribe_heshu
+    name: 和术部
+    aliases: []
+    kind: faction
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 瀚州八部之一，善驯马。
+
+  - id: fac_tribe_suoda
+    name: 索达部
+    aliases: []
+    kind: faction
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 瀚州八部之一，善贸易。
+
+  - id: fac_tianluo
+    name: 天罗
+    aliases: ["天罗组织"]
+    kind: faction
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 九州暗杀组织公共势力。
+
+  - id: fac_heluo_guild
+    name: 河络工坊
+    aliases: ["河络"]
+    kind: faction
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 精于机械、蒸汽与机关术之种族及工坊。
+
+  - id: fac_yuzu
+    name: 羽族
+    aliases: ["羽人"]
+    kind: faction
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 九州六大种族之一，长于高空与羽翼飞行。
+
+  - id: fac_meizu
+    name: 魅族
+    aliases: ["魅灵"]
+    kind: faction
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 九州六大种族之一，精神聚灵形态。
+
+  - id: fac_kuafu
+    name: 夸父
+    aliases: []
+    kind: faction
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 九州六大种族之一，体格伟岸善战。
+
+  - id: fac_jiaoren
+    name: 鲛人
+    aliases: ["鲛族"]
+    kind: faction
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    owner_work: 九州公共底盘
+    owner_author: 九州设定组
+    notes: 九州六大种族之一，居于海域擅织鲛绡。
+
+  - id: fac_wugong_jiuhou
+    name: 五公九侯
+    aliases: []
+    kind: faction
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末"]
+    owner_work: 端朝制度公设
+    owner_author: 苏冰
+    notes: 端朝开国十四功臣勋贵阶层总称。
+
+  - id: fac_zhenping_su
+    name: 镇平侯苏氏
+    aliases: ["镇平侯苏氏世家", "清江侯苏氏"]
+    kind: faction
+    policy: open_canon
+    era_phases: ["端中", "端中后期", "端末"]
+    owner_work: 镇平侯苏氏世家
+    owner_author: 九州设定组
+    notes: 端武帝中兴所封九侯世家之一，融入穆如血统。
+
+  - id: fac_housheng
+    name: 后晟
+    aliases: ["地下后晟"]
+    kind: faction
+    policy: open_canon
+    era_phases: ["端初", "端中", "端中后期", "端末"]
+    owner_work: 年表-九纪元版
+    owner_author: 九州设定组
+    notes: 端初失国后潜伏于天启皇城地下迷宫三百余年的晟朝遗脉。
+
+  - id: loc_yinglin_palace
+    name: 霙琳宫
+    aliases: []
+    kind: location
+    policy: open_canon
+    era_phases: ["端末", "东西端分裂期"]
+    owner_work: 九州·斛珠夫人回溯公设
+    owner_author: 萧如瑟
+    notes: 牧云笙督建之天启宫苑，端末战火中随旧天启焚毁。

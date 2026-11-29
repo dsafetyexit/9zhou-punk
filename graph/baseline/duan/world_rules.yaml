@@ -1,0 +1,106 @@
+era: 端朝
+era_id: duan
+duration_hint: 约三百年（建于晟朝末年之后）
+phases:
+  - name: 端初
+    order: 1
+    summary: 牧云雄疆与穆如天彤雪炽原立约，入天启建端朝并封五公九侯。
+  - name: 端中
+    order: 2
+    summary: 大端稳固共治时期，中州繁盛，北陆驻军制衡。
+  - name: 端中后期
+    order: 2.5
+    summary: 天罗暗流涌动、皇室与世家暗藏裂痕的承前时期。
+  - name: 端末
+    order: 3
+    summary: 星命之争、银容之变、邺王之乱与穆如氏流放。
+  - name: 东西端分裂期
+    order: 4
+    summary: 端朝解体，穆如寒江立西端于宛州，牧云涣守东端于中州。
+
+rules:
+  - id: rule_jiuzhou_geography
+    name: 三陆九州宏观地理
+    summary: 九州自晁末海水倒灌后分东陆、北陆、西陆，共九大州。
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    contradiction_patterns:
+      - "(?:九州|大陆)(?:从未|并未)(?:分裂|隔海)|三陆(?:连为一体|未分)"
+    source_ref: 九州宏观公共基础设定
+
+  - id: rule_jiuzhou_races
+    name: 九州六大种族共识
+    summary: 九州主要智慧种族为人族、羽族、河络、夸父、魅族与鲛人。
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    contradiction_patterns:
+      - "(?:河络|羽族|魅族|夸父|鲛人)(?:早已|自古|从来)?不存在"
+    source_ref: 九州宏观公共基础设定
+
+  - id: rule_jiuzhou_astrology_arcana
+    name: 星象与秘术基本法则
+    summary: 星象十二主星与九大主星牵动星命，秘术师依精神力操控元气。
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    contradiction_patterns:
+      - "(?:九州|大端)(?:从来没有|不存在)(?:星命|秘术|星辰之力)"
+    source_ref: 九州宏观公共基础设定
+
+  - id: rule_xuechiyuan_pact
+    name: 雪炽原双雄盟约
+    summary: 牧云氏为帝坐朝堂，穆如氏掌天下兵马，共治大端三百年。
+    era_phases: ["端初", "端中", "端中后期", "端末"]
+    contradiction_patterns:
+      - "牧云(?:与|和)穆如(?:从未|并未)(?:结盟|立约|共治)"
+      - "穆如(?:氏|家)入天启(?:称帝|登基)"
+      - "穆如铁骑(?:从未|并不)归穆如"
+    source_ref: 端朝建朝核心公设
+
+  - id: rule_tianqi_layout
+    name: 天启城三城形制
+    summary: 天启城为大端帝都，由荒城、墟城、皇城三重格局构成。
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    contradiction_patterns:
+      - "天启城(?:并非|不是)大端(?:帝都|都城)"
+      - "天启城(?:只有一重|没有皇城|不存在墟城)"
+    source_ref: 端朝地理制度公设
+
+  - id: rule_wugong_jiuhou
+    name: 端朝五公九侯世系制度
+    summary: 端朝开国封五公九侯十四功臣家族，世系与朝堂爵制森严。
+    era_phases: ["端初", "端中", "端中后期", "端末"]
+    contradiction_patterns:
+      - "端朝(?:从未封|不存在|没有)(?:五公九侯|五公|九侯)"
+    source_ref: 苏冰《荦荦大端》制度摘要
+
+  - id: rule_hanzhou_eight_tribes
+    name: 北陆瀚州八部格局
+    summary: 瀚州游牧八部为硕风、赫兰、龙格、速沁、苦速、丹尧、和术、索达。
+    era_phases: ["端初", "端中", "端中后期", "端末", "东西端分裂期"]
+    contradiction_patterns:
+      - "瀚州八部(?:并无|不含|没有)(?:硕风|赫兰|龙格|速沁|苦速|丹尧|和术|索达)"
+    source_ref: 端朝北陆部族公设
+
+  - id: rule_duan_split
+    name: 东西端分裂格局
+    summary: 端末邺王之乱与穆如流放后，宛州立西端、中州天启守东端。
+    era_phases: ["东西端分裂期"]
+    contradiction_patterns:
+      - "(?:东西端分裂期|西端与东端并立之时).{0,24}(?:大端仍一统宛州|天下共主未裂)"
+      - "大端(?:在分裂期仍|于东西端并立后)一统宛州"
+    source_ref: 端朝末年史纲公设
+
+  - id: rule_underground_housheng
+    name: 皇城地下后晟遗脉
+    summary: 晟朝皇族残部在端初潜入天启皇城地下迷宫，维系“后晟”三百余年。
+    era_phases: ["端初", "端中", "端中后期", "端末"]
+    contradiction_patterns:
+      - "晟朝皇族(?:彻底灭绝|无一幸存)"
+      - "皇城地下(?:从无|不存在)后晟"
+    source_ref: 年表-九纪元版 / 九州·海上牧云记
+
+  - id: rule_duan_wuhou_zhenping
+    name: 端武中兴与镇平侯苏氏
+    summary: 端武帝中兴再封九侯，镇平侯苏氏位列其中并融入穆如血统。
+    era_phases: ["端中", "端中后期", "端末"]
+    contradiction_patterns:
+      - "端武帝(?:从未|并未)再封九侯"
+      - "镇平侯苏氏(?:并非|不是)端朝世家"
+    source_ref: 镇平侯苏氏世家 / 年表-端朝

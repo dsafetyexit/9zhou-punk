@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Defensive copyright isolation: never commit third-party copyrighted novels/ebooks
+local_corpus/
+local_reference/
+*.epub
+*.pdf
+*.mobi
+*.azw3
+*.docx
+graph/local_private/
+*.fingerprints.json
+external_fingerprints.json
+
+# Temporary artifacts
+*.tmp
+*.log

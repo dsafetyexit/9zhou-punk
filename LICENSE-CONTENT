@@ -1,0 +1,35 @@
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+
+Scope:
+This license applies to all original community-contributed fiction, prose chapters,
+and incremental community worldbuilding entries stored under:
+  - corpus/
+  - graph/community/
+
+(Software tools, parsers, schemas, and CI automation under src/, scripts/, tests/,
+and .github/ are separately licensed under the MIT License in LICENSE-CODE.)
+
+Human-Readable Summary of CC BY-NC-SA 4.0:
+You are free to:
+  - Share: copy and redistribute the material in any medium or format
+  - Adapt: remix, transform, and build upon the material
+
+Under the following terms:
+  - Attribution (BY): You must give appropriate credit, provide a link to the
+    license, and indicate if changes were made.
+  - NonCommercial (NC): You may not use the material for commercial purposes.
+  - ShareAlike (SA): If you remix, transform, or build upon the material, you
+    must distribute your contributions under the same license as the original.
+  - No additional restrictions: You may not apply legal terms or technological
+    measures that legally restrict others from doing anything the license permits.
+
+Full legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+Important Upstream Boundary & Anti-Adaptation Notice:
+This project is free, open-source, non-commercial, distributes zero published
+third-party original texts, and prohibits using this repository to publicly
+publish adaptations or retcons of published original characters, plots, or
+established canon settings. Contributions in this repository build only upon
+abstract public Jiuzhou macro worldbuilding concepts and original community
+canon. Any underlying rights in separately published third-party works remain
+strictly with their respective authors and rightsholders (see DISCLAIMER.md).
